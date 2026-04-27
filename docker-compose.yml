@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  user-service:
+    build: ./user_service/userservice
+    ports:
+      - "8001:8000"
+
+  product-service:
+    build: ./product_service/productservice
+    ports:
+      - "8002:8000"
